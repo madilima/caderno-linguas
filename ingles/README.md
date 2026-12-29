@@ -67,6 +67,7 @@ Resumos de gramática com exemplos, dicas para quem fala português e exercício
 | 31 | Conectivos e argumentação — *although, despite, whereas* | [31-conectivos-e-argumentacao.md](avancado/31-conectivos-e-argumentacao.md) |
 | 32 | Registro e suavização — *I was wondering if* | [32-registro-e-suavizacao.md](avancado/32-registro-e-suavizacao.md) |
 | 33 | Collocations e expressões — *make a decision* | [33-collocations-e-expressoes.md](avancado/33-collocations-e-expressoes.md) |
+| 34 | Cenas de série: como se fala de verdade — *how'd it go?, no worries, I'm good* | [34-cenas-de-serie.md](avancado/34-cenas-de-serie.md) |
 
 Legenda usada nos arquivos:
 - ✅ certo / ❌ errado

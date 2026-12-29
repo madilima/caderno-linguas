@@ -1,6 +1,6 @@
 # Espanhol — Gramática (A1 ao C1)
 
-Resumos com exemplos, dicas para quem fala português e exercícios com gabarito. As lições 1 a 17 (A1 a B1) partem das fichas de aula; as de 18 a 21 fecham o B1, as de 22 a 27 são de B2 e as de 28 a 32, de C1.
+Resumos com exemplos, dicas para quem fala português e exercícios com gabarito. As lições 1 a 17 (A1 a B1) partem das fichas de aula; as de 18 a 21 fecham o B1, as de 22 a 27 são de B2, as de 28 a 32, de C1, e a 33 traz cenas no estilo de série.
 
 ## Índice (ordem sugerida de estudo)
 
@@ -39,6 +39,7 @@ Resumos com exemplos, dicas para quem fala português e exercícios com gabarito
 | 30 | Conectores e argumentação — *sin embargo, dado que* | [30-conectores-y-argumentacion.md](30-conectores-y-argumentacion.md) |
 | 31 | Registro e variedades — *tú, vos, usted, vosotros* | [31-registro-y-variedades.md](31-registro-y-variedades.md) |
 | 32 | Expressões e falsos amigos avançados — *meter la pata, echar de menos* | [32-modismos-y-falsos-amigos.md](32-modismos-y-falsos-amigos.md) |
+| 33 | Cenas de série: como se fala de verdade — *tía, es que..., ¿qué onda?, dale* | [33-escenas-de-serie.md](33-escenas-de-serie.md) |
 | ✔ | Gabarito dos exercícios das fichas (PDFs) | [gabarito-fichas.md](gabarito-fichas.md) |
 
 Legenda usada nos arquivos:

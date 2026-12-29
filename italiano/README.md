@@ -44,6 +44,7 @@ Resumos de gramática com exemplos, dicas para quem fala português e exercício
 | 18 | Voz passiva e *si* impessoal — *si mangia bene* | [18-passiva-e-si-impessoal.md](avancado/18-passiva-e-si-impessoal.md) |
 | 19 | *Passato remoto* e discurso indireto | [19-passato-remoto-e-discurso-indireto.md](avancado/19-passato-remoto-e-discurso-indireto.md) |
 | 20 | Conectivos, registro e expressões | [20-conectivos-registro-expressoes.md](avancado/20-conectivos-registro-expressoes.md) |
+| 21 | Cenas de série: como se fala de verdade — *vabbè, dai, boh, figurati* | [21-cenas-de-serie.md](avancado/21-cenas-de-serie.md) |
 
 Legenda usada nos arquivos:
 - ✅ certo / ❌ errado

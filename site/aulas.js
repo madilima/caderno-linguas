@@ -86,6 +86,12 @@ export const idiomas = [
         ],
       },
       {
+        nome: 'Fala natural',
+        aulas: [
+          ['33-escenas-de-serie', 'Cenas de série', 'tía, es que..., ¿qué onda?, dale'],
+        ],
+      },
+      {
         nome: 'Fichas de aula',
         aulas: [
           ['preterito_indefinido_regulares', 'Ficha: indefinido dos verbos regulares', 'ayer comí con Paula'],
@@ -168,6 +174,12 @@ export const idiomas = [
           ['avancado/33-collocations-e-expressoes', 'Collocations e expressões', 'make a decision'],
         ],
       },
+      {
+        nome: 'Fala natural',
+        aulas: [
+          ['avancado/34-cenas-de-serie', 'Cenas de série', 'how\'d it go?, no worries, I\'m good'],
+        ],
+      },
     ],
   },
   {
@@ -219,6 +231,12 @@ export const idiomas = [
           ['avancado/18-passiva-e-si-impessoal', 'Voz passiva e si impessoal', 'è stato scritto, si mangia bene'],
           ['avancado/19-passato-remoto-e-discurso-indireto', 'Passato remoto e discurso indireto', 'fu, disse, ha detto che'],
           ['avancado/20-conectivos-registro-expressoes', 'Conectivos, registro e expressões', 'tuttavia, anzi, in bocca al lupo'],
+        ],
+      },
+      {
+        nome: 'Fala natural',
+        aulas: [
+          ['avancado/21-cenas-de-serie', 'Cenas de série', 'vabbè, dai, boh, figurati'],
         ],
       },
     ],
@@ -274,6 +292,12 @@ export const idiomas = [
           ['avancado/20-escrita-formal-e-proverbios', 'Escrita formal, sino-coreano e provérbios', '한다, 한자어, 속담'],
         ],
       },
+      {
+        nome: 'Fala natural',
+        aulas: [
+          ['avancado/21-cenas-de-serie', 'Cenas de série', '야, 헐, 말도 마, 그치?'],
+        ],
+      },
     ],
   },
   {
@@ -325,6 +349,12 @@ export const idiomas = [
           ['avancado/18-keigo', 'Keigo: a linguagem de respeito', '敬語'],
           ['avancado/19-estruturas-avancadas', 'Estruturas avançadas', 'わけ, もの, こと, によって, ばかり'],
           ['avancado/20-escrita-formal-e-proverbios', 'Escrita formal, conectivos e provérbios', 'である, しかし, 四字熟語'],
+        ],
+      },
+      {
+        nome: 'Fala natural',
+        aulas: [
+          ['avancado/21-cenas-de-serie', 'Cenas de série', 'マジで, なんでもない, 〜じゃん'],
         ],
       },
     ],

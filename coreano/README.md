@@ -44,6 +44,7 @@ Resumos de gramática com exemplos, dicas para quem fala português e exercício
 | 18 | Passiva e causativa — 이/히/리/기, 게 하다 | [18-passiva-e-causativa.md](avancado/18-passiva-e-causativa.md) |
 | 19 | Terminações com nuance — 거든요, 잖아요, 더라고요 | [19-terminacoes-com-nuance.md](avancado/19-terminacoes-com-nuance.md) |
 | 20 | Escrita formal, sino-coreano e provérbios | [20-escrita-formal-e-proverbios.md](avancado/20-escrita-formal-e-proverbios.md) |
+| 21 | Cenas de série: como se fala de verdade — 야, 헐, 말도 마, 그치? | [21-cenas-de-serie.md](avancado/21-cenas-de-serie.md) |
 
 Legenda usada nos arquivos:
 - ✅ certo / ❌ errado

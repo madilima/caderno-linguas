@@ -6,11 +6,11 @@ No ar em <https://madilima.github.io/caderno-linguas/>.
 
 | Idioma | Níveis | Lições | Quiz |
 |---|---|---|---|
-| [Espanhol](espanhol/README.md) | A1 ao C1 | 35 | [¡Olé!](quiz/espanhol/README.md), 197 perguntas |
-| [Inglês](ingles/README.md) | A1 ao C1, com inglês técnico | 34 | [Hello, World!](quiz/ingles/README.md), 260 perguntas |
-| [Italiano](italiano/README.md) | A1 ao C1 | 21 | [Andiamo!](quiz/italiano/README.md), 100 perguntas |
-| [Coreano](coreano/README.md) | A1 ao C1 | 21 | [Hwaiting!](quiz/coreano/README.md), 100 perguntas |
-| [Japonês](japones/README.md) | N5 ao N1 | 21 | [Ganbatte!](quiz/japones/README.md), 100 perguntas |
+| [Espanhol](espanhol/README.md) | A1 ao C1 | 36 | [¡Olé!](quiz/espanhol/README.md), 197 perguntas |
+| [Inglês](ingles/README.md) | A1 ao C1, com inglês técnico | 35 | [Hello, World!](quiz/ingles/README.md), 260 perguntas |
+| [Italiano](italiano/README.md) | A1 ao C1 | 22 | [Andiamo!](quiz/italiano/README.md), 100 perguntas |
+| [Coreano](coreano/README.md) | A1 ao C1 | 22 | [Hwaiting!](quiz/coreano/README.md), 100 perguntas |
+| [Japonês](japones/README.md) | N5 ao N1 | 22 | [Ganbatte!](quiz/japones/README.md), 100 perguntas |
 
 ## Como abrir
 

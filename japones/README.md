@@ -44,6 +44,7 @@ Resumos de gramática com exemplos, dicas para quem fala português e exercício
 | 18 | Keigo: a linguagem de respeito — 敬語 | [18-keigo.md](avancado/18-keigo.md) |
 | 19 | Estruturas avançadas — わけ, もの, によって | [19-estruturas-avancadas.md](avancado/19-estruturas-avancadas.md) |
 | 20 | Escrita formal, conectivos e provérbios | [20-escrita-formal-e-proverbios.md](avancado/20-escrita-formal-e-proverbios.md) |
+| 21 | Cenas de série: como se fala de verdade — マジで, なんでもない, 〜じゃん | [21-cenas-de-serie.md](avancado/21-cenas-de-serie.md) |
 
 Legenda usada nos arquivos:
 - ✅ certo / ❌ errado

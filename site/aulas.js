@@ -16,6 +16,7 @@ export const idiomas = [
     saudacao: '¡Hola!',
     resumo: 'Dos artigos ao subjuntivo, até as expressões e variedades do nível avançado.',
     quiz: { nome: '¡Olé! Quiz de espanhol', chave: 'quiz-espanhol:v1', total: 197 },
+    roda: { chave: 'roda-espanhol:v1', total: 112 },
     grupos: [
       {
         nome: 'Primeiros passos',
@@ -109,6 +110,7 @@ export const idiomas = [
     saudacao: 'Hello!',
     resumo: 'Do verbo to be ao nível avançado, com inglês técnico no caminho.',
     quiz: { nome: 'Hello, World! Quiz de inglês', chave: 'quiz-ingles:v1', total: 260 },
+    roda: { chave: 'roda-ingles:v1', total: 125 },
     grupos: [
       {
         nome: 'Básico (A1)',
@@ -191,6 +193,7 @@ export const idiomas = [
     saudacao: 'Ciao!',
     resumo: 'Do essere e avere ao congiuntivo, com as pegadinhas de quem fala português.',
     quiz: { nome: 'Andiamo! Quiz de italiano', chave: 'quiz-italiano:v1', total: 100 },
+    roda: { chave: 'roda-italiano:v1', total: 97 },
     grupos: [
       {
         nome: 'Básico (A1)',
@@ -250,6 +253,7 @@ export const idiomas = [
     saudacao: '안녕하세요!',
     resumo: 'Começa pelo hangul e vai até a escrita formal e os provérbios.',
     quiz: { nome: 'Hwaiting! Quiz de coreano', chave: 'quiz-coreano:v1', total: 100 },
+    roda: { chave: 'roda-coreano:v1', total: 52 },
     grupos: [
       {
         nome: 'Básico (TOPIK 1)',
@@ -309,6 +313,7 @@ export const idiomas = [
     saudacao: 'こんにちは!',
     resumo: 'Hiragana, katakana e kanji primeiro; depois, das partículas ao keigo.',
     quiz: { nome: 'Ganbatte! Quiz de japonês', chave: 'quiz-japones:v1', total: 100 },
+    roda: { chave: 'roda-japones:v1', total: 73 },
     grupos: [
       {
         nome: 'Básico (N5)',

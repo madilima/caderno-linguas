@@ -12,6 +12,9 @@
   'quiz-<idioma>:v1':
     { resolvidos: [ids já acertados], recorde: melhor % numa rodada, temas: [temas marcados] }
 
+  'roda-<idioma>:v1':
+    { resolvidos: [palavras já escritas], recordes: { a2: 18 }, modo: 'escrever' ou 'falar', relogio: true }
+
   O XP total é calculado a partir disso, então não tem como sair do lugar.
 */
 import { idiomas } from './aulas.js';
@@ -142,13 +145,48 @@ export function registrarResposta(idioma, pergunta, acertou) {
   return xp;
 }
 
+// ---------- Roda das Letras ----------
+
+export function lerRoda(idioma) {
+  const roda = ler(idioma.roda.chave);
+  return {
+    resolvidos: Array.isArray(roda.resolvidos) ? roda.resolvidos : [],
+    recordes: objeto(roda.recordes),
+    modo: roda.modo === 'falar' ? 'falar' : 'escrever',
+    relogio: roda.relogio !== false,
+  };
+}
+
+export function gravarRoda(idioma, roda) {
+  gravar(idioma.roda.chave, roda);
+  salvar();
+}
+
+/** Palavra nova escrita vale como pergunta nova; repetida ou só falada, como treino. */
+export function registrarLetra(idioma, id, acertou, escrita) {
+  const roda = lerRoda(idioma);
+  let xp = 0;
+  if (acertou && escrita && !roda.resolvidos.includes(id)) {
+    roda.resolvidos.push(id);
+    xp = XP.pergunta;
+  } else if (acertou) {
+    xp = XP.repetida;
+    estado.treino += xp;
+  }
+  somarHoje(xp);
+  gravarRoda(idioma, roda);
+  return xp;
+}
+
 // ---------- totais ----------
+
+export const letrasDominadas = (idioma) => Math.min(idioma.roda.total, lerRoda(idioma).resolvidos.length);
 
 export const dominadas = (idioma) => Math.min(idioma.quiz.total, lerQuiz(idioma).resolvidos.length);
 
 export function xpTotal() {
   const ids = new Set(idiomas.flatMap((idioma) => idioma.aulas.map((aula) => aula.id)));
   const licoes = Object.keys(estado.lidas).filter((id) => ids.has(id)).length;
-  const perguntas = idiomas.reduce((soma, idioma) => soma + dominadas(idioma), 0);
+  const perguntas = idiomas.reduce((soma, idioma) => soma + dominadas(idioma) + letrasDominadas(idioma), 0);
   return licoes * XP.licao + perguntas * XP.pergunta + estado.treino;
 }

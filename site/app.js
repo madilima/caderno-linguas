@@ -3,12 +3,13 @@
 
   O endereço depois do # escolhe a tela:
     #/                         painel
-    #/arena                    os quizzes de todos os idiomas
+    #/arena                    os jogos de todos os idiomas
     #/espanhol                 a trilha de um idioma
     #/espanhol/quiz            o quiz de um idioma
+    #/espanhol/roda            a Roda das Letras de um idioma
     #/espanhol/01-articulo-…   uma lição, lida direto do arquivo .md
 
-  O progresso fica em estado.js, e os quizzes em quiz.js.
+  O progresso fica em estado.js, os quizzes em quiz.js e a Roda das Letras em roda.js.
 */
 import { idiomas } from './aulas.js';
 import { converter } from './markdown.js';
@@ -28,9 +29,10 @@ const aulaPorId = new Map(idiomas.flatMap((idioma) => idioma.aulas.map((aula) =>
 const idiomaPorId = new Map(idiomas.map((idioma) => [idioma.id, idioma]));
 
 import {
-  METAS, XP, alternarLida, aoMudar, chaveDoDia, dominadas, estado, foiLida, lerQuiz, salvar, sequencia, xpDeHoje, xpTotal,
+  METAS, XP, alternarLida, aoMudar, chaveDoDia, dominadas, estado, foiLida, lerQuiz, letrasDominadas, salvar, sequencia, xpDeHoje, xpTotal,
 } from './estado.js';
 import { encerrarQuiz, quizCompleto, quizRelampago } from './quiz.js';
+import { encerrarRoda, rodaDasLetras } from './roda.js';
 
 const $ = (id) => document.getElementById(id);
 const principal = $('conteudo');
@@ -59,7 +61,7 @@ function desenharTrilho() {
   };
   $('navegacao').innerHTML =
     link('#/', icone('painel') + 'Painel') +
-    link('#/arena', icone('arena') + 'Arena de Quizzes') +
+    link('#/arena', icone('arena') + 'Arena de Jogos') +
     '<p>Idiomas</p>' +
     idiomas
       .map((idioma) => link('#/' + idioma.id, '<b data-idioma="' + idioma.id + '">' + idioma.codigo + '</b>' + idioma.nome + '<small>' + porcento(lidasDe(idioma), idioma.aulas.length) + '%</small>'))
@@ -208,6 +210,16 @@ const cartaoDeQuiz = (idioma) => {
   );
 };
 
+const cartaoDeRoda = (idioma) => {
+  const feitas = letrasDominadas(idioma);
+  return (
+    '<li class="jogo jogo--roda" data-idioma="' + idioma.id + '"><p class="jogo__arte" aria-hidden="true"><span>' + idioma.codigo + '</span></p>' +
+    '<div class="jogo__corpo"><h3>Roda das Letras: ' + idioma.nome.toLowerCase() + '</h3>' +
+    '<p class="suave">' + feitas + ' de ' + idioma.roda.total + ' palavras dominadas</p>' + barra(feitas, idioma.roda.total) +
+    '<a class="botao botao--vazado" href="#/' + idioma.id + '/roda">' + (feitas ? 'Continuar' : 'Girar a roda') + '</a></div></li>'
+  );
+};
+
 function telaInicio(focarEm) {
   const ativo = idiomaPorId.get(estado.ativo);
   const proxima = continuar(ativo);
@@ -223,8 +235,8 @@ function telaInicio(focarEm) {
     '<a class="botao" href="#/' + proxima.id + '">' + (lidasDe(ativo) ? 'Continuar trilha' : 'Começar trilha') + '</a></section>' +
     '<section class="cartao relampago" id="relampago" data-idioma="' + ativo.id + '"><header><span class="selo selo--rosa">' + icone('raio') + '</span>' +
     '<div><h2>Quiz Relâmpago</h2><p class="rotulo rotulo--rosa" data-info>' + ativo.nome + '</p></div></header><div data-pergunta></div></section>' +
-    '<section><header class="linha"><h2>Arena de Quizzes</h2><a href="#/arena">Abrir a arena</a></header><ul class="jogos">' +
-    [ativo, ...idiomas.filter((idioma) => idioma !== ativo)].slice(0, 3).map(cartaoDeQuiz).join('') + '</ul></section>';
+    '<section><header class="linha"><h2>Arena de Jogos</h2><a href="#/arena">Abrir a arena</a></header><ul class="jogos">' +
+    cartaoDeQuiz(ativo) + cartaoDeRoda(ativo) + cartaoDeQuiz(idiomas.find((idioma) => idioma !== ativo)) + '</ul></section>';
 
   ligarBusca();
   principal.querySelector('.idiomas').addEventListener('click', (evento) => {
@@ -240,17 +252,19 @@ function telaInicio(focarEm) {
 
 function telaArena() {
   principal.innerHTML =
-    '<header class="cabeca"><h1 tabindex="-1">Arena de Quizzes</h1><p class="suave">Cada pergunta nova que você acerta vale ' + XP.pergunta + ' XP. Errou? A regra aparece na hora.</p></header>' +
-    '<ul class="jogos">' + idiomas.map(cartaoDeQuiz).join('') + '</ul>';
+    '<header class="cabeca"><h1 tabindex="-1">Arena de Jogos</h1><p class="suave">Cada pergunta ou palavra nova que você acerta vale ' + XP.pergunta + ' XP.</p></header>' +
+    '<section><header class="linha"><h2>Roda das Letras</h2><span class="suave">Uma pista para cada letra, em todos os níveis</span></header><ul class="jogos">' + idiomas.map(cartaoDeRoda).join('') + '</ul></section>' +
+    '<section><header class="linha"><h2>Quizzes</h2><span class="suave">Errou? A regra aparece na hora</span></header><ul class="jogos">' + idiomas.map(cartaoDeQuiz).join('') + '</ul></section>';
 }
 
 // ---------- um idioma ----------
 
 const cabecaDoIdioma = (idioma, aba) =>
-  '<header class="cabeca"><p class="cabeca__saudacao" lang="' + idioma.lang + '">' + idioma.saudacao + '</p><h1 tabindex="-1">' + (aba === 'quiz' ? idioma.quiz.nome : idioma.nome) + '</h1>' +
-  '<p class="suave">' + (aba === 'quiz' ? idioma.quiz.total + ' perguntas sobre as lições, com a regra explicada a cada resposta.' : idioma.resumo) + '</p></header>' +
+  '<header class="cabeca"><p class="cabeca__saudacao" lang="' + idioma.lang + '">' + idioma.saudacao + '</p><h1 tabindex="-1">' + (aba === 'quiz' ? idioma.quiz.nome : aba === 'roda' ? 'Roda das Letras' : idioma.nome) + '</h1>' +
+  '<p class="suave">' + (aba === 'quiz' ? idioma.quiz.total + ' perguntas sobre as lições, com a regra explicada a cada resposta.' : aba === 'roda' ? idioma.roda.total + ' palavras em ' + idioma.nome.toLowerCase() + ', com um tema para cada nível.' : idioma.resumo) + '</p></header>' +
   '<nav class="abas" aria-label="' + idioma.nome + '"><a href="#/' + idioma.id + '"' + (aba === 'trilha' ? ' aria-current="page"' : '') + '>' + icone('livro') + 'Trilha</a>' +
-  '<a href="#/' + idioma.id + '/quiz"' + (aba === 'quiz' ? ' aria-current="page"' : '') + '>' + icone('arena') + 'Quiz</a></nav>';
+  '<a href="#/' + idioma.id + '/quiz"' + (aba === 'quiz' ? ' aria-current="page"' : '') + '>' + icone('arena') + 'Quiz</a>' +
+  '<a href="#/' + idioma.id + '/roda"' + (aba === 'roda' ? ' aria-current="page"' : '') + '>' + icone('roda') + 'Roda</a></nav>';
 
 function telaIdioma(idioma) {
   const lidas = lidasDe(idioma);
@@ -287,6 +301,11 @@ function telaIdioma(idioma) {
 function telaQuiz(idioma) {
   principal.innerHTML = cabecaDoIdioma(idioma, 'quiz') + '<section class="cartao rodada"></section>';
   quizCompleto(principal.querySelector('.rodada'), idioma);
+}
+
+function telaRoda(idioma) {
+  principal.innerHTML = cabecaDoIdioma(idioma, 'roda') + '<section class="cartao rodada"></section>';
+  rodaDasLetras(principal.querySelector('.rodada'), idioma);
 }
 
 // ---------- uma lição ----------
@@ -422,8 +441,8 @@ async function abrir() {
   const [caminho, busca] = decodeURIComponent(location.hash.slice(2)).split('?');
   const secao = new URLSearchParams(busca).get('s');
   const achada = aulaPorId.get(caminho);
-  const doQuiz = idiomaPorId.get(caminho.replace(/\/quiz$/, ''));
-  const idioma = achada ? achada.idioma : doQuiz;
+  const doIdioma = idiomaPorId.get(caminho.replace(/\/(quiz|roda)$/, ''));
+  const idioma = achada ? achada.idioma : doIdioma;
 
   if (caminho !== aberta || !secao) {
     const primeira = aberta === null;
@@ -431,14 +450,16 @@ async function abrir() {
     pedido += 1;
     sumario = '';
     encerrarQuiz();
+    encerrarRoda();
     if (document.body.classList.contains('menu-aberto')) menu(false);
     if ('speechSynthesis' in window) speechSynthesis.cancel();
     document.body.dataset.idioma = idioma ? idioma.id : '';
-    const nome = achada ? achada.aula.titulo : caminho === 'arena' ? 'Arena de Quizzes' : idioma && caminho.endsWith('/quiz') ? 'Quiz' : '';
+    const nome = achada ? achada.aula.titulo : caminho === 'arena' ? 'Arena de Jogos' : idioma && caminho.endsWith('/quiz') ? 'Quiz' : idioma && caminho.endsWith('/roda') ? 'Roda das Letras' : '';
     document.title = [nome, idioma && idioma.nome, 'Caderno de Línguas'].filter(Boolean).join(' · ');
 
     if (achada) await telaAula(achada);
     else if (idioma && caminho.endsWith('/quiz')) telaQuiz(idioma);
+    else if (idioma && caminho.endsWith('/roda')) telaRoda(idioma);
     else if (idioma) telaIdioma(idioma);
     else if (caminho === 'arena') telaArena();
     else telaInicio();

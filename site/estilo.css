@@ -271,6 +271,67 @@ kbd { padding: 0.05rem 0.4rem; font: inherit; background: var(--noite); border: 
 .revisao__item strong { font-weight: 400; font-size: 1.1rem; }
 .revisao__item b { font-weight: 400; color: var(--verde); }
 
+/* ---------- Roda das Letras ---------- */
+
+.jogo--roda .jogo__arte { background: radial-gradient(circle at 50% 50%, #2a1552 0 2.1rem, transparent 2.15rem), repeating-conic-gradient(from 0deg at 50% 50%, var(--cor) 0 2deg, transparent 2deg 15deg), radial-gradient(circle at 50% 50%, #2a1552 0 45%, var(--noite) 80%); }
+.jogo--roda .jogo__arte::before, .jogo--roda .jogo__arte::after { display: none; }
+.jogo--roda .jogo__arte span { margin: 0; }
+
+.relogio { display: inline-flex; align-items: center; gap: 0.6rem; min-height: 2.75rem; margin-top: 0.5rem; cursor: pointer; }
+.relogio input { width: 1.2rem; height: 1.2rem; accent-color: var(--ciano); }
+.niveis { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 13rem), 1fr)); gap: 0.75rem; margin-top: 1rem; }
+.nivel { display: grid; gap: 0.25rem; align-content: start; width: 100%; height: 100%; padding: 1rem; text-align: left; background: var(--baixo); border: 1px solid var(--linha); border-radius: 16px; transition: background-color 120ms, border-color 120ms; }
+.nivel:hover { background: var(--topo); border-color: var(--cor); }
+.nivel__nome { font-family: var(--titulo); font-weight: 400; color: var(--cor); }
+.nivel .nivel__nome { font-size: 1.25rem; }
+.nivel .suave { font-size: 0.85rem; }
+
+.palco { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 1.5rem 2rem; margin-top: 1rem; }
+.roda { --d: 19rem; position: relative; width: var(--d); height: var(--d); margin: 0 auto; overflow: hidden; border: 2px solid var(--cor); border-radius: 50%; background: radial-gradient(circle, transparent 0 58%, var(--noite) 58.5%); }
+.roda li { position: absolute; inset: 0; display: grid; justify-items: center; align-items: start; padding-top: calc(var(--d) * 0.035); transform: rotate(calc(360deg * var(--i) / var(--total))); pointer-events: none; }
+.roda li span { display: grid; place-items: center; width: calc(var(--d) * 0.092); height: calc(var(--d) * 0.092); font-size: calc(var(--d) * 0.05); line-height: 1; background: var(--topo); border-radius: 50%; transform: rotate(calc(-360deg * var(--i) / var(--total))); transition: background-color 220ms; }
+.roda .atual span { color: var(--noite); background: var(--cor); box-shadow: 0 0 0 3px var(--noite), 0 0 0 5px var(--cor); }
+.roda .certa span { color: var(--noite); background: var(--verde); }
+.roda .errada span { color: var(--noite); background: var(--erro); text-decoration: line-through; }
+.roda__centro { position: absolute; inset: 21%; display: grid; align-content: center; justify-items: center; background: var(--alto); border-radius: 50%; }
+.roda__centro b { font-family: var(--titulo); font-size: calc(var(--d) * 0.26); font-weight: 400; line-height: 1.1; }
+.roda__centro small { min-height: 1em; font-family: 'Teko', var(--fonte); font-size: 1.75rem; line-height: 1; font-variant-numeric: tabular-nums; color: var(--ciano); }
+
+.pista { position: relative; padding: 1.25rem; background: var(--noite); border: 1px solid var(--linha); border-radius: 16px; text-align: center; }
+.pista__numero { margin-bottom: 0.5rem; font-size: 0.85rem; color: var(--cor); }
+.pista__texto { font-size: 1.35rem; overflow-wrap: anywhere; }
+.pista__texto:focus { outline: none; }
+.letras { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.3rem; margin-top: 1rem; }
+.letras span { display: grid; place-items: center; width: 2.1rem; height: 2.5rem; font-size: 1.2rem; text-transform: uppercase; background: var(--alto); border: 1px solid var(--linha); border-radius: 8px; }
+.letras .dada { color: var(--noite); background: var(--cor); border-color: var(--cor); }
+.letras .vez { border-color: var(--ciano); box-shadow: inset 0 0 0 1px var(--ciano); }
+.letras .certa { color: var(--noite); background: var(--verde); border-color: var(--verde); }
+.letras .errada { color: var(--noite); background: var(--erro); border-color: var(--erro); }
+/* O campo de verdade fica por cima dos quadradinhos, invisível: tocar neles abre o teclado. */
+.letras__campo { display: block; width: 100%; height: 3rem; margin-top: -2.75rem; padding: 0; font-size: 1rem; opacity: 0; cursor: text; }
+.letras:has(+ .letras__campo:focus-visible) { outline: 2px solid var(--ciano); outline-offset: 6px; border-radius: 6px; }
+.treme { animation: treme 260ms linear; }
+@keyframes treme { 25% { transform: translateX(-6px); } 75% { transform: translateX(6px); } }
+.nota { min-height: 1.6rem; margin-top: 0.75rem; color: var(--suave); }
+.acao { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.65rem; margin-top: 0.75rem; }
+.pecas { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem; margin-top: 1rem; }
+.pecas button { min-width: 2.9rem; min-height: 2.9rem; padding: 0.25rem; font-size: 1.25rem; background: var(--topo); border: 1px solid var(--linha); border-radius: 10px; }
+.pecas button:hover { border-color: var(--cor); }
+.pecas .usada { opacity: 0.3; cursor: default; }
+
+.apresenta { display: flex; align-items: center; gap: 0.75rem; min-height: 5rem; margin-top: 1rem; }
+.robo { width: 4.5rem; height: 4.5rem; flex: none; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.robo__antena { stroke: var(--linha); stroke-width: 3; }
+.robo__luz { fill: var(--cor); }
+.robo__corpo, .robo__cabeca { fill: var(--violeta); }
+.robo__visor { fill: var(--noite); }
+.robo__rosto { stroke: var(--cor); stroke-width: 4; }
+.robo__rosto path { display: none; }
+[data-humor='calmo'] .robo__calmo, [data-humor='feliz'] .robo__feliz, [data-humor='triste'] .robo__triste { display: inline; }
+.balao { padding: 0.5rem 1rem; background: var(--alto); border: 1px solid var(--linha); border-radius: 14px 14px 14px 2px; }
+.balao:empty { visibility: hidden; }
+.revisao__item b + .suave { margin-left: 0.25rem; }
+
 /* ---------- trilha de um idioma ---------- */
 
 .cabeca__saudacao { font-family: var(--titulo); color: var(--cor); }
@@ -416,6 +477,12 @@ main > .abas + .cartao { margin-top: 1.25rem; }
   main { padding-top: 1.5rem; }
 }
 
+@media (max-width: 48rem) {
+  .palco { grid-template-columns: minmax(0, 1fr); }
+  .roda { --d: min(17rem, 74vw); }
+  .palco--teclado .mesa { order: -1; }
+}
+
 @media (max-width: 36rem) {
   .busca { flex-basis: 100%; }
   .idiomas { grid-template-columns: 1fr 1fr; }
@@ -428,5 +495,5 @@ main > .abas + .cartao { margin-top: 1.25rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  * { transition: none !important; }
+  * { transition: none !important; animation: none !important; }
 }

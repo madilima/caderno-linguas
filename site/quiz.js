@@ -6,7 +6,7 @@ import { icone } from './icones.js';
 import { XP, estado, gravarQuiz, lerQuiz, registrarResposta } from './estado.js';
 
 // O que muda de um idioma para outro.
-const FALAS = {
+export const FALAS = {
   espanhol: { comecar: '¡Vamos!', proxima: 'Siguiente', deNovo: 'Jugar otra vez', quase: 'Casi…', elogios: ['¡Muy bien!', '¡Correcto!', '¡Genial!', '¡Perfecto!', '¡Eso es!'] },
   ingles: { comecar: "Let's go!", proxima: 'Next', deNovo: 'Play again', quase: 'Almost…', elogios: ['Well done!', 'Correct!', 'Nice!', 'Perfect!', 'Spot on!'] },
   italiano: { comecar: 'Andiamo!', proxima: 'Avanti', deNovo: 'Ancora una volta', quase: 'Quasi…', elogios: ['Benissimo!', 'Esatto!', 'Ottimo!', 'Perfetto!', 'Proprio così!'] },
@@ -44,14 +44,14 @@ function sortear(perguntas, resolvidos, quantas) {
 
 // ---------- ouvir a frase ----------
 
-function vozDe(lang) {
+export function vozDe(lang) {
   if (!('speechSynthesis' in window)) return null;
   return speechSynthesis.getVoices().find((voz) => voz.lang.toLowerCase().startsWith(lang)) || null;
 }
 // Alguns navegadores só devolvem as vozes na segunda vez que são pedidas.
 vozDe('en');
 
-function falar(texto, lang) {
+export function falar(texto, lang) {
   const voz = vozDe(lang);
   if (!voz) return;
   const fala = new SpeechSynthesisUtterance(texto);

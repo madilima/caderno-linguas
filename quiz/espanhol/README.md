@@ -1,6 +1,6 @@
 # ¡Olé! Quiz de espanhol
 
-Quiz de múltipla escolha para praticar o que está nas aulas de [espanhol/](../../espanhol/README.md). São 107 perguntas em 14 temas.
+Quiz de múltipla escolha para praticar o que está nas aulas de [espanhol/](../../espanhol/README.md), dos artigos ao nível avançado. São 197 perguntas em 29 temas.
 
 | Tema | Aula | Perguntas |
 |---|---|---|
@@ -17,6 +17,21 @@ Quiz de múltipla escolha para praticar o que está nas aulas de [espanhol/](../
 | Futuro simple | 15 | 7 |
 | Condicional | 16 | 8 |
 | *Tener que* / *hay que* | 17 | 6 |
+| Ser e estar | 18 | 6 |
+| Pronomes de objeto | 19 | 6 |
+| Por e para | 20 | 6 |
+| Imperativo | 21 | 6 |
+| Presente do subjuntivo | 22 | 6 |
+| Indicativo ou subjuntivo | 23 | 6 |
+| Subjuntivo passado e hipóteses | 24 | 6 |
+| Discurso indireto | 25 | 6 |
+| Perífrases verbais | 26 | 6 |
+| Passiva e usos de se | 27 | 6 |
+| Relativos | 28 | 6 |
+| Verbos de mudança | 29 | 6 |
+| Conectores e argumentação | 30 | 6 |
+| Registro e variedades | 31 | 6 |
+| Expressões e falsos amigos | 32 | 6 |
 | Falsos amigos e gênero | README | 10 |
 
 ## Como jogar

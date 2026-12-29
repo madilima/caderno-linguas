@@ -6,7 +6,7 @@ No ar em <https://madilima.github.io/caderno-linguas/>.
 
 | Idioma | Níveis | Lições | Quiz |
 |---|---|---|---|
-| [Espanhol](espanhol/README.md) | A1 ao B1 | 20 | [¡Olé!](quiz/espanhol/README.md), 107 perguntas |
+| [Espanhol](espanhol/README.md) | A1 ao C1 | 35 | [¡Olé!](quiz/espanhol/README.md), 197 perguntas |
 | [Inglês](ingles/README.md) | A1 ao C1, com inglês técnico | 34 | [Hello, World!](quiz/ingles/README.md), 260 perguntas |
 | [Italiano](italiano/README.md) | A1 ao C1 | 21 | [Andiamo!](quiz/italiano/README.md), 100 perguntas |
 | [Coreano](coreano/README.md) | A1 ao C1 | 21 | [Hwaiting!](quiz/coreano/README.md), 100 perguntas |

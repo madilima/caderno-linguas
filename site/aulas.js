@@ -12,10 +12,10 @@ export const idiomas = [
     nome: 'Espanhol',
     codigo: 'ES',
     lang: 'es',
-    niveis: 'A1 ao B1',
+    niveis: 'A1 ao C1',
     saudacao: '¡Hola!',
-    resumo: 'Gramática do A1 ao B1, dos artigos ao condicional.',
-    quiz: { nome: '¡Olé! Quiz de espanhol', chave: 'quiz-espanhol:v1', total: 107 },
+    resumo: 'Dos artigos ao subjuntivo, até as expressões e variedades do nível avançado.',
+    quiz: { nome: '¡Olé! Quiz de espanhol', chave: 'quiz-espanhol:v1', total: 197 },
     grupos: [
       {
         nome: 'Primeiros passos',
@@ -53,6 +53,36 @@ export const idiomas = [
           ['15-futuro-simple', 'Futuro simple', 'mañana lloverá'],
           ['16-condicional-simple', 'Condicional simple', 'me gustaría, deberías'],
           ['17-tener-que-hay-que', 'Obrigação', 'tener que, hay que'],
+        ],
+      },
+      {
+        nome: 'Consolidando o B1',
+        aulas: [
+          ['18-ser-y-estar', 'Ser e estar', 'es médica, está cansada'],
+          ['19-pronombres-objeto', 'Pronomes de objeto', 'lo, la, le, se lo'],
+          ['20-por-y-para', 'Por e para', 'por ti, para ti'],
+          ['21-imperativo', 'Imperativo', 'ven, no vengas, dígame'],
+        ],
+      },
+      {
+        nome: 'Intermediário superior (B2)',
+        aulas: [
+          ['22-subjuntivo-presente', 'Presente do subjuntivo', 'quiero que vengas, ojalá llueva'],
+          ['23-indicativo-o-subjuntivo', 'Indicativo ou subjuntivo', 'creo que es, no creo que sea'],
+          ['24-subjuntivo-pasado-e-hipotesis', 'Subjuntivo no passado e hipóteses', 'si tuviera, si hubiera sabido'],
+          ['25-estilo-indirecto', 'Discurso indireto', 'dijo que vendría'],
+          ['26-perifrasis-verbales', 'Perífrases verbais', 'llevo dos años estudiando'],
+          ['27-pasiva-y-se', 'Voz passiva e usos de se', 'se venden pisos, se me cayó'],
+        ],
+      },
+      {
+        nome: 'Avançado (C1)',
+        aulas: [
+          ['28-relativos', 'Relativos', 'que, quien, cuyo, lo que'],
+          ['29-verbos-de-cambio', 'Verbos de mudança', 'ponerse, volverse, hacerse, quedarse'],
+          ['30-conectores-y-argumentacion', 'Conectores e argumentação', 'sin embargo, dado que'],
+          ['31-registro-y-variedades', 'Registro e variedades', 'tú, vos, usted, vosotros'],
+          ['32-modismos-y-falsos-amigos', 'Expressões e falsos amigos avançados', 'meter la pata, echar de menos'],
         ],
       },
       {

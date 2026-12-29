@@ -24,6 +24,21 @@ export const TEMAS = {
   futuro: { nome: 'Futuro simple', aula: '15' },
   condicional: { nome: 'Condicional', aula: '16' },
   obligacion: { nome: 'Tener que / hay que', aula: '17' },
+  serestar: { nome: "Ser e estar", aula: '18' },
+  objeto: { nome: "Pronomes de objeto", aula: '19' },
+  porpara: { nome: "Por e para", aula: '20' },
+  imperativo: { nome: "Imperativo", aula: '21' },
+  subjpresente: { nome: "Presente do subjuntivo", aula: '22' },
+  modo: { nome: "Indicativo ou subjuntivo", aula: '23' },
+  hipotesis: { nome: "Subjuntivo passado e hipóteses", aula: '24' },
+  indirecto: { nome: "Discurso indireto", aula: '25' },
+  perifrasis: { nome: "Perífrases verbais", aula: '26' },
+  se: { nome: "Passiva e usos de se", aula: '27' },
+  relativos: { nome: "Relativos", aula: '28' },
+  cambio: { nome: "Verbos de mudança", aula: '29' },
+  conectores: { nome: "Conectores e argumentação", aula: '30' },
+  registro: { nome: "Registro e variedades", aula: '31' },
+  modismos: { nome: "Expressões e falsos amigos", aula: '32' },
   vocabulario: { nome: 'Falsos amigos e gênero', aula: 'README' },
 };
 
@@ -150,6 +165,126 @@ export const PERGUNTAS = [
   { id: 'obl-4', tema: 'obligacion', frase: 'Vosotros dos ___ colocar el sofá.', opcoes: ['tenéis que', 'tienen que', 'hay que', 'tenéis'], explica: 'Vosotros: tenéis que.' },
   { id: 'obl-5', tema: 'obligacion', frase: 'No ___ traer nada a la fiesta. (não precisa)', opcoes: ['hace falta', 'hay', 'tiene', 'falta que'], explica: '"No hace falta" + infinitivo = não precisa.' },
   { id: 'obl-6', tema: 'obligacion', frase: 'En Japón ___ quitarse los zapatos al entrar en casa.', opcoes: ['hay que', 'hayn que', 'tienen', 'hay de'], explica: '"Hay que" é impessoal e nunca muda.' },
+
+  // ----- Ser e estar -----
+  { id: "serestar-1", tema: "serestar", frase: "¿Dónde ___ el baño?", opcoes: ["está", "es", "hay", "son"], explica: "Localização de lugares: estar, mesmo que o português use \"é\"." },
+  { id: "serestar-2", tema: "serestar", frase: "La reunión ___ en la sala 3.", opcoes: ["es", "está", "hay", "son"], explica: "Evento que acontece: ser." },
+  { id: "serestar-3", tema: "serestar", frase: "¡Date prisa! ¿Ya ___ lista?", opcoes: ["estás", "eres", "es", "estar"], explica: "Estar listo = estar pronto. Ser listo = ser inteligente." },
+  { id: "serestar-4", tema: "serestar", frase: "Este profesor ___ aburrido: todos se duermen. (= é chato)", opcoes: ["es", "está", "son", "estar"], explica: "Ser aburrido = ser chato. Estar aburrido = estar entediado." },
+  { id: "serestar-5", tema: "serestar", frase: "No comas esa manzana, ___ verde. (= não madura)", opcoes: ["está", "es", "son", "ser"], explica: "Estar verde = não estar maduro." },
+  { id: "serestar-6", tema: "serestar", frase: "Estoy de acuerdo ___ que hay que cambiar.", opcoes: ["en", "de", "para", "a"], explica: "Estar de acuerdo en que + frase." },
+
+  // ----- Pronomes de objeto -----
+  { id: "objeto-1", tema: "objeto", frase: "¿Conoces a Laura? —Sí, ___ conozco.", opcoes: ["la", "le", "lo", "se"], explica: "Objeto direto feminino: la." },
+  { id: "objeto-2", tema: "objeto", frase: "¿Le diste el libro a Ana? —Sí, ___ di.", opcoes: ["se lo", "le lo", "lo le", "se le"], explica: "Le + lo vira se lo." },
+  { id: "objeto-3", tema: "objeto", frase: "Veo ___ mi hermano todos los días.", opcoes: ["a", "(nada)", "al", "en"], explica: "Pessoa como objeto direto leva a." },
+  { id: "objeto-4", tema: "objeto", frase: "¡No ___! (isso, a mim)", opcoes: ["me lo digas", "dígasmelo", "me lo di", "lo me digas"], explica: "No negativo, os pronomes vão antes, com o indireto primeiro." },
+  { id: "objeto-5", tema: "objeto", frase: "Voy a ___. (o carro)", opcoes: ["comprarlo", "lo comprar", "comprarle", "compro lo"], explica: "Com infinitivo, o pronome vai colado no fim." },
+  { id: "objeto-6", tema: "objeto", frase: "___ di las llaves a mis padres.", opcoes: ["Les", "Los", "Se", "Las"], explica: "O objeto indireto aparece repetido: les... a mis padres." },
+
+  // ----- Por e para -----
+  { id: "porpara-1", tema: "porpara", frase: "Gracias ___ tu ayuda.", opcoes: ["por", "para", "de", "con"], explica: "Agradecer por um motivo: por." },
+  { id: "porpara-2", tema: "porpara", frase: "Necesito el informe ___ el lunes. (prazo)", opcoes: ["para", "por", "en", "a"], explica: "Prazo: para." },
+  { id: "porpara-3", tema: "porpara", frase: "Paseamos ___ el parque.", opcoes: ["por", "para", "a", "de"], explica: "Lugar por onde se passa: por." },
+  { id: "porpara-4", tema: "porpara", frase: "Lo compré ___ veinte euros.", opcoes: ["por", "para", "de", "con"], explica: "Preço, troca: por." },
+  { id: "porpara-5", tema: "porpara", frase: "Lleva paraguas ___ si acaso.", opcoes: ["por", "para", "en", "con"], explica: "Expressão fixa: por si acaso." },
+  { id: "porpara-6", tema: "porpara", frase: "¿___ no viniste?", opcoes: ["Por qué", "Porque", "Porqué", "Para que"], explica: "Pergunta: por qué, separado e com acento." },
+
+  // ----- Imperativo -----
+  { id: "imperativo-1", tema: "imperativo", frase: "(tú) ___ la mesa, por favor.", opcoes: ["Pon", "Pone", "Ponga", "Pones"], explica: "Imperativo irregular de poner com tú: pon." },
+  { id: "imperativo-2", tema: "imperativo", frase: "(tú) No ___ tarde.", opcoes: ["llegues", "llega", "llegas", "llegue"], explica: "O negativo usa o subjuntivo: no llegues." },
+  { id: "imperativo-3", tema: "imperativo", frase: "(usted) ___ un momento, por favor.", opcoes: ["Espere", "Espera", "Esperes", "Esperad"], explica: "Com usted: espere." },
+  { id: "imperativo-4", tema: "imperativo", frase: "(tú) ___ aquí ahora mismo.", opcoes: ["Ven", "Viene", "Vengas", "Vienes"], explica: "Imperativo de venir com tú: ven." },
+  { id: "imperativo-5", tema: "imperativo", frase: "(vosotros) ___ la verdad.", opcoes: ["Decid", "Decir", "Digáis", "Dicen"], explica: "Vosotros: troca o -r por -d." },
+  { id: "imperativo-6", tema: "imperativo", frase: "(usted) ___, ¿dónde está la estación?", opcoes: ["Perdone", "Perdona", "Perdonas", "Perdonad"], explica: "Formal: perdone." },
+
+  // ----- Presente do subjuntivo -----
+  { id: "subjpresente-1", tema: "subjpresente", frase: "Quiero que ___ conmigo. (tú)", opcoes: ["vengas", "vienes", "venir", "vendrás"], explica: "Desejo sobre outra pessoa: subjuntivo." },
+  { id: "subjpresente-2", tema: "subjpresente", frase: "Ojalá ___ sol mañana.", opcoes: ["haga", "hace", "hará", "hacer"], explica: "Ojalá sempre pede subjuntivo." },
+  { id: "subjpresente-3", tema: "subjpresente", frase: "Es importante que ___ bien. (vosotros)", opcoes: ["durmáis", "dormís", "dormáis", "dormir"], explica: "Verbos em -ir mudam também em vosotros: durmáis." },
+  { id: "subjpresente-4", tema: "subjpresente", frase: "Quiero ___ médica. (eu mesma)", opcoes: ["ser", "que sea", "sea", "que soy"], explica: "Mesmo sujeito: infinitivo." },
+  { id: "subjpresente-5", tema: "subjpresente", frase: "Me alegra que ___ aquí. (tú)", opcoes: ["estés", "estás", "estar", "estarás"], explica: "Sentimento: subjuntivo." },
+  { id: "subjpresente-6", tema: "subjpresente", frase: "Dice mi madre que ___ a cenar ya. (ordem, tú)", opcoes: ["vengas", "vienes", "vendrás", "venir"], explica: "Decir que + ordem pede subjuntivo." },
+
+  // ----- Indicativo ou subjuntivo -----
+  { id: "modo-1", tema: "modo", frase: "No creo que ___ verdad.", opcoes: ["sea", "es", "será", "ser"], explica: "Opinião negada: subjuntivo." },
+  { id: "modo-2", tema: "modo", frase: "Creo que ___ razón. (tú)", opcoes: ["tienes", "tengas", "tener", "tuvieras"], explica: "Opinião afirmada: indicativo." },
+  { id: "modo-3", tema: "modo", frase: "Cuando ___ a casa, te llamaré.", opcoes: ["llegue", "llego", "llegaré", "llegar"], explica: "Cuando + futuro pede presente do subjuntivo." },
+  { id: "modo-4", tema: "modo", frase: "A lo mejor ___ mañana.", opcoes: ["viene", "venga", "venir", "viniera"], explica: "A lo mejor pede indicativo." },
+  { id: "modo-5", tema: "modo", frase: "Te lo explico para que lo ___.", opcoes: ["entiendas", "entiendes", "entender", "entenderás"], explica: "Para que: sempre subjuntivo." },
+  { id: "modo-6", tema: "modo", frase: "No hay nadie que ___ la respuesta.", opcoes: ["sepa", "sabe", "sabrá", "saber"], explica: "Algo que não existe: subjuntivo." },
+
+  // ----- Subjuntivo passado e hipóteses -----
+  { id: "hipotesis-1", tema: "hipotesis", frase: "Si ___ dinero, viajaría más.", opcoes: ["tuviera", "tendría", "tengo", "tenga"], explica: "Hipótese irreal: si + imperfeito do subjuntivo." },
+  { id: "hipotesis-2", tema: "hipotesis", frase: "Si mañana ___, nos quedamos en casa.", opcoes: ["llueve", "llueva", "lloverá", "lloviera"], explica: "Condição real: presente do indicativo." },
+  { id: "hipotesis-3", tema: "hipotesis", frase: "Si lo hubiera sabido, te ___.", opcoes: ["habría llamado", "habré llamado", "llamaré", "llame"], explica: "Passado impossível: habría + particípio." },
+  { id: "hipotesis-4", tema: "hipotesis", frase: "Quería que tú me ___.", opcoes: ["ayudaras", "ayudas", "ayudes", "ayudarías"], explica: "Verbo principal no passado: imperfeito do subjuntivo." },
+  { id: "hipotesis-5", tema: "hipotesis", frase: "Habla como si ___ el jefe.", opcoes: ["fuera", "es", "sea", "sería"], explica: "Como si pede imperfeito do subjuntivo." },
+  { id: "hipotesis-6", tema: "hipotesis", frase: "Si hubiera estudiado medicina, ahora ___ médica.", opcoes: ["sería", "fuera sido", "seré", "soy"], explica: "Causa no passado, efeito agora: condicional." },
+
+  // ----- Discurso indireto -----
+  { id: "indirecto-1", tema: "indirecto", frase: "\"Estoy cansado.\" → Dijo que ___ cansado.", opcoes: ["estaba", "estar", "esté", "estaría"], explica: "Presente vira imperfecto." },
+  { id: "indirecto-2", tema: "indirecto", frase: "\"Te llamaré.\" → Dijo que me ___.", opcoes: ["llamaría", "llamaré", "llamara", "llamó"], explica: "Futuro vira condicional." },
+  { id: "indirecto-3", tema: "indirecto", frase: "Me preguntó ___ tenía hermanos.", opcoes: ["si", "que", "qué", "sí"], explica: "Pergunta de sim ou não: si, sem acento." },
+  { id: "indirecto-4", tema: "indirecto", frase: "Me pidió que ___ un momento.", opcoes: ["esperara", "esperaba", "esperar", "esperaré"], explica: "Pedido no passado: imperfeito do subjuntivo." },
+  { id: "indirecto-5", tema: "indirecto", frase: "\"Compré un coche.\" → Dijo que ___ un coche.", opcoes: ["había comprado", "compraba", "compraría", "haya comprado"], explica: "Indefinido vira pluscuamperfecto." },
+  { id: "indirecto-6", tema: "indirecto", frase: "\"Lo haré mañana.\" → Dijo que lo haría ___.", opcoes: ["al día siguiente", "ayer", "el día anterior", "hoy"], explica: "Mañana vira al día siguiente." },
+
+  // ----- Perífrases verbais -----
+  { id: "perifrasis-1", tema: "perifrasis", frase: "___ dos años estudiando español.", opcoes: ["Llevo", "Hago", "Soy", "Estoy"], explica: "Llevar + tempo + gerúndio." },
+  { id: "perifrasis-2", tema: "perifrasis", frase: "___ de llegar, dame un minuto.", opcoes: ["Acabo", "Vuelvo", "Suelo", "Sigo"], explica: "Acabar de = ter feito agora mesmo." },
+  { id: "perifrasis-3", tema: "perifrasis", frase: "Los domingos ___ comer con mi familia. (costumo)", opcoes: ["suelo", "acostumbro de", "dejo de", "llevo"], explica: "Soler = costumar." },
+  { id: "perifrasis-4", tema: "perifrasis", frase: "Me llamó ayer y hoy ha vuelto ___ llamar.", opcoes: ["a", "de", "por", "en"], explica: "Volver a = fazer de novo." },
+  { id: "perifrasis-5", tema: "perifrasis", frase: "Quiero dejar ___ fumar.", opcoes: ["de", "a", "por", "en"], explica: "Dejar de = parar de." },
+  { id: "perifrasis-6", tema: "perifrasis", frase: "Juan ya no estudia, pero Ana ___ estudiando.", opcoes: ["sigue", "suele", "vuelve", "deja"], explica: "Seguir + gerúndio = continuar." },
+
+  // ----- Passiva e usos de se -----
+  { id: "se-1", tema: "se", frase: "Se ___ pisos.", opcoes: ["venden", "vende", "vender", "vendes"], explica: "No se passivo, o verbo concorda: venden pisos." },
+  { id: "se-2", tema: "se", frase: "___ las llaves en casa. (sem querer, eu)", opcoes: ["Se me olvidaron", "Me se olvidaron", "Se me olvidó", "Me olvidaron"], explica: "Se + me + verbo concordando com las llaves." },
+  { id: "se-3", tema: "se", frase: "La novela fue ___ por Cervantes.", opcoes: ["escrita", "escrito", "escribida", "escribiendo"], explica: "O particípio concorda com la novela." },
+  { id: "se-4", tema: "se", frase: "La gente ___ mucho en esta ciudad.", opcoes: ["corre", "corren", "corremos", "correr"], explica: "La gente pede verbo no singular." },
+  { id: "se-5", tema: "se", frase: "Es tarde, ___. (vou embora)", opcoes: ["me voy", "voy", "se va", "me quedo"], explica: "Ir embora = irse." },
+  { id: "se-6", tema: "se", frase: "En España se ___ tarde.", opcoes: ["cena", "cenan", "cenamos", "cenar"], explica: "Se impessoal: verbo no singular." },
+
+  // ----- Relativos -----
+  { id: "relativos-1", tema: "relativos", frase: "No entiendo ___ dices.", opcoes: ["lo que", "el que", "que lo", "lo cual"], explica: "\"O que\" (uma ideia) = lo que." },
+  { id: "relativos-2", tema: "relativos", frase: "La chica con ___ salgo es de Cuba.", opcoes: ["la que", "que la", "cuya", "lo que"], explica: "Preposição + artigo + que: con la que." },
+  { id: "relativos-3", tema: "relativos", frase: "Es un escritor ___ novelas son famosas.", opcoes: ["cuyas", "cuyo", "cuyas las", "que"], explica: "Cuyo concorda com o que vem depois: cuyas novelas." },
+  { id: "relativos-4", tema: "relativos", frase: "Llegó tarde, ___ me molestó.", opcoes: ["lo cual", "el cual", "cuyo", "quien"], explica: "Retoma a frase inteira: lo cual." },
+  { id: "relativos-5", tema: "relativos", frase: "___ bueno es que tenemos tiempo.", opcoes: ["Lo", "El", "La", "Los"], explica: "Lo + adjetivo = \"a parte boa\"." },
+  { id: "relativos-6", tema: "relativos", frase: "Fue en Lima ___ nos conocimos.", opcoes: ["donde", "cuando", "quien", "cual"], explica: "Ênfase em um lugar: donde." },
+
+  // ----- Verbos de mudança -----
+  { id: "cambio-1", tema: "cambio", frase: "Me ___ nervioso antes de los exámenes.", opcoes: ["pongo", "hago", "convierto", "quedo"], explica: "Mudança de humor passageira: ponerse." },
+  { id: "cambio-2", tema: "cambio", frase: "Estudió mucho y se ___ médica.", opcoes: ["hizo", "puso", "quedó", "convirtió"], explica: "Profissão, com esforço: hacerse." },
+  { id: "cambio-3", tema: "cambio", frase: "Se ___ viudo muy joven.", opcoes: ["quedó", "puso", "hizo", "convirtió"], explica: "Resultado de uma perda: quedarse." },
+  { id: "cambio-4", tema: "cambio", frase: "El pueblo se convirtió ___ una gran ciudad.", opcoes: ["en", "a", "de", "por"], explica: "Convertirse en + substantivo." },
+  { id: "cambio-5", tema: "cambio", frase: "Con los años se ha ___ muy desconfiado.", opcoes: ["vuelto", "puesto", "llegado", "convertido"], explica: "Mudança de caráter: volverse." },
+  { id: "cambio-6", tema: "cambio", frase: "¿___ a las ocho en la plaza? (combinar encontro)", opcoes: ["Quedamos", "Nos quedamos", "Nos ponemos", "Quedarse"], explica: "Combinar = quedar, sem se." },
+
+  // ----- Conectores e argumentação -----
+  { id: "conectores-1", tema: "conectores", frase: "No es médico, ___ enfermero.", opcoes: ["sino", "pero", "si no", "sino que"], explica: "Corrigir uma negação: sino." },
+  { id: "conectores-2", tema: "conectores", frase: "No me llamó, ___ me escribió.", opcoes: ["sino que", "sino", "pero que", "si no"], explica: "Com verbo conjugado: sino que." },
+  { id: "conectores-3", tema: "conectores", frase: "Es muy caro; de ahí que poca gente lo ___.", opcoes: ["compre", "compra", "comprará", "comprar"], explica: "De ahí que pede subjuntivo." },
+  { id: "conectores-4", tema: "conectores", frase: "\"Todavía\" significa:", opcoes: ["ainda", "todavia, porém", "toda vez", "contudo"], explica: "Todavía = ainda. Todavia = sin embargo." },
+  { id: "conectores-5", tema: "conectores", frase: "___ yo cocino, tú pones la mesa. (enquanto)", opcoes: ["Mientras", "En cuanto", "Entretanto", "Hasta"], explica: "Enquanto = mientras. En cuanto = assim que." },
+  { id: "conectores-6", tema: "conectores", frase: "A pesar ___ que llovía, salimos.", opcoes: ["de", "a", "en", "por"], explica: "A pesar de que." },
+
+  // ----- Registro e variedades -----
+  { id: "registro-1", tema: "registro", frase: "(Argentina) ¿Vos de dónde ___?", opcoes: ["sos", "eres", "es", "sois"], explica: "Ser com vos: sos." },
+  { id: "registro-2", tema: "registro", frase: "¿Usted ___ algo más?", opcoes: ["desea", "deseas", "deseáis", "desead"], explica: "Usted usa a 3ª pessoa." },
+  { id: "registro-3", tema: "registro", frase: "Le agradecería que me ___ la información.", opcoes: ["enviara", "envía", "enviaría", "enviar"], explica: "Agradecería que + imperfeito do subjuntivo." },
+  { id: "registro-4", tema: "registro", frase: "Qual é a despedida formal?", opcoes: ["Atentamente,", "Un beso,", "Hasta luego, tío", "¡Dale!"], explica: "Atentamente ou Un cordial saludo encerram e-mails formais." },
+  { id: "registro-5", tema: "registro", frase: "Na Espanha, \"ordenador\" é:", opcoes: ["computador", "chefe", "arquivo", "organizador"], explica: "Na América diz-se computadora." },
+  { id: "registro-6", tema: "registro", frase: "Forma mais educada de pedir:", opcoes: ["Quisiera un café.", "Quiero un café.", "Dame un café.", "Un café, ya."], explica: "Quisiera e quería suavizam o pedido." },
+
+  // ----- Expressões e falsos amigos -----
+  { id: "modismos-1", tema: "modismos", frase: "\"Meter la pata\" significa:", opcoes: ["dar uma mancada", "chutar", "correr", "ajudar"], explica: "Meter la pata = cometer uma gafe." },
+  { id: "modismos-2", tema: "modismos", frase: "\"Ser pan comido\" significa:", opcoes: ["ser muito fácil", "ter muita fome", "ser velho", "estar acabado"], explica: "Equivale a \"ser moleza\"." },
+  { id: "modismos-3", tema: "modismos", frase: "Vamos a ___ un proyecto nuevo.", opcoes: ["desarrollar", "desenvolver", "desenrollar", "arrollar"], explica: "Desenvolver = desarrollar. Desenvolver, em espanhol, é desembrulhar." },
+  { id: "modismos-4", tema: "modismos", frase: "Mañana ___ 30 años.", opcoes: ["cumplo", "hago", "completo", "soy"], explica: "Fazer aniversário = cumplir años." },
+  { id: "modismos-5", tema: "modismos", frase: "Te ___ de menos.", opcoes: ["echo", "hago", "tengo", "siento"], explica: "Sentir falta = echar de menos." },
+  { id: "modismos-6", tema: "modismos", frase: "\"Acordarse\" significa:", opcoes: ["lembrar-se", "acordar", "combinar", "adormecer"], explica: "Acordar (do sono) = despertarse." },
 
   // ----- Vocabulário: falsos amigos e gênero -----
   { id: 'voc-1', tema: 'vocabulario', frase: '"Exquisito" significa:', opcoes: ['delicioso', 'esquisito', 'caro', 'raro'], explica: 'Exquisito = delicioso. Esquisito em espanhol é "raro".' },

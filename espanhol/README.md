@@ -1,6 +1,6 @@
-# Espanhol — Gramática (A1/A2/B1)
+# Espanhol — Gramática (A1 ao C1)
 
-Resumos feitos a partir das fichas de aula, com exemplos extras, dicas para quem fala português e exercícios com gabarito.
+Resumos com exemplos, dicas para quem fala português e exercícios com gabarito. As lições 1 a 17 (A1 a B1) partem das fichas de aula; as de 18 a 21 fecham o B1, as de 22 a 27 são de B2 e as de 28 a 32, de C1.
 
 ## Índice (ordem sugerida de estudo)
 
@@ -24,6 +24,21 @@ Resumos feitos a partir das fichas de aula, com exemplos extras, dicas para quem
 | 15 | Futuro simple — *mañana lloverá* | [15-futuro-simple.md](15-futuro-simple.md) |
 | 16 | Condicional simple — *me gustaría, deberías* | [16-condicional-simple.md](16-condicional-simple.md) |
 | 17 | Obrigação — *tener que* / *hay que* | [17-tener-que-hay-que.md](17-tener-que-hay-que.md) |
+| 18 | Ser e estar — *es médica, está cansada* | [18-ser-y-estar.md](18-ser-y-estar.md) |
+| 19 | Pronomes de objeto — *lo, la, le, se lo* | [19-pronombres-objeto.md](19-pronombres-objeto.md) |
+| 20 | Por e para — *por ti, para ti* | [20-por-y-para.md](20-por-y-para.md) |
+| 21 | Imperativo — *ven, no vengas, dígame* | [21-imperativo.md](21-imperativo.md) |
+| 22 | Presente do subjuntivo — *quiero que vengas, ojalá llueva* | [22-subjuntivo-presente.md](22-subjuntivo-presente.md) |
+| 23 | Indicativo ou subjuntivo — *creo que es, no creo que sea* | [23-indicativo-o-subjuntivo.md](23-indicativo-o-subjuntivo.md) |
+| 24 | Subjuntivo no passado e hipóteses — *si tuviera, si hubiera sabido* | [24-subjuntivo-pasado-e-hipotesis.md](24-subjuntivo-pasado-e-hipotesis.md) |
+| 25 | Discurso indireto — *dijo que vendría* | [25-estilo-indirecto.md](25-estilo-indirecto.md) |
+| 26 | Perífrases verbais — *llevo dos años estudiando* | [26-perifrasis-verbales.md](26-perifrasis-verbales.md) |
+| 27 | Voz passiva e usos de se — *se venden pisos, se me cayó* | [27-pasiva-y-se.md](27-pasiva-y-se.md) |
+| 28 | Relativos — *que, quien, cuyo, lo que* | [28-relativos.md](28-relativos.md) |
+| 29 | Verbos de mudança — *ponerse, volverse, hacerse, quedarse* | [29-verbos-de-cambio.md](29-verbos-de-cambio.md) |
+| 30 | Conectores e argumentação — *sin embargo, dado que* | [30-conectores-y-argumentacion.md](30-conectores-y-argumentacion.md) |
+| 31 | Registro e variedades — *tú, vos, usted, vosotros* | [31-registro-y-variedades.md](31-registro-y-variedades.md) |
+| 32 | Expressões e falsos amigos avançados — *meter la pata, echar de menos* | [32-modismos-y-falsos-amigos.md](32-modismos-y-falsos-amigos.md) |
 | ✔ | Gabarito dos exercícios das fichas (PDFs) | [gabarito-fichas.md](gabarito-fichas.md) |
 
 Legenda usada nos arquivos:

@@ -1,6 +1,6 @@
-# Inglês — do básico ao inglês técnico (A1 → B1 + Tech)
+# Inglês — do básico ao avançado (A1 → C1 + Tech)
 
-Resumos de gramática com exemplos, dicas para quem fala português e exercícios com gabarito. A trilha começa no verbo *to be* e termina no inglês do dia a dia de quem programa: documentação, mensagens de erro, commits, pull requests e reuniões.
+Resumos de gramática com exemplos, dicas para quem fala português e exercícios com gabarito. A trilha começa no verbo *to be*, passa pelo inglês do dia a dia de quem programa (documentação, mensagens de erro, commits, pull requests e reuniões) e chega ao nível avançado.
 
 ## Índice (ordem sugerida de estudo)
 
@@ -45,6 +45,28 @@ Resumos de gramática com exemplos, dicas para quem fala português e exercício
 | 19 | Lendo documentação e mensagens de erro | [19-documentacao-e-erros.md](tecnico/19-documentacao-e-erros.md) |
 | 20 | Commits, pull requests e code review | [20-commits-e-pull-requests.md](tecnico/20-commits-e-pull-requests.md) |
 | 21 | Reuniões, daily, mensagens e entrevistas | [21-reunioes-e-entrevistas.md](tecnico/21-reunioes-e-entrevistas.md) |
+
+### Intermediário superior (B2)
+
+| # | Tema | Arquivo |
+|---|------|---------|
+| 22 | Orações relativas — *who, which, that, whose* | [22-oracoes-relativas.md](intermediario-superior/22-oracoes-relativas.md) |
+| 23 | Contando histórias no passado — *was doing, had done, used to* | [23-contando-historias-no-passado.md](intermediario-superior/23-contando-historias-no-passado.md) |
+| 24 | *Wish* e condicionais mistas — *I wish I knew* | [24-wish-e-condicionais-mistas.md](intermediario-superior/24-wish-e-condicionais-mistas.md) |
+| 25 | Discurso indireto — *she said she was busy* | [25-discurso-indireto.md](intermediario-superior/25-discurso-indireto.md) |
+| 26 | Gerúndio ou infinitivo — *enjoy doing, want to do* | [26-gerundio-ou-infinitivo.md](intermediario-superior/26-gerundio-ou-infinitivo.md) |
+| 27 | Modais de dedução e do passado — *must be, should have done* | [27-modais-de-deducao.md](intermediario-superior/27-modais-de-deducao.md) |
+| 28 | Futuro contínuo e perfeito — *I'll have finished* | [28-futuro-continuo-e-perfeito.md](intermediario-superior/28-futuro-continuo-e-perfeito.md) |
+
+### Avançado (C1)
+
+| # | Tema | Arquivo |
+|---|------|---------|
+| 29 | Inversão e ênfase — *never have I seen* | [29-inversao-e-enfase.md](avancado/29-inversao-e-enfase.md) |
+| 30 | Particípios e passiva avançada — *having finished, is said to be* | [30-participios-e-passiva-avancada.md](avancado/30-participios-e-passiva-avancada.md) |
+| 31 | Conectivos e argumentação — *although, despite, whereas* | [31-conectivos-e-argumentacao.md](avancado/31-conectivos-e-argumentacao.md) |
+| 32 | Registro e suavização — *I was wondering if* | [32-registro-e-suavizacao.md](avancado/32-registro-e-suavizacao.md) |
+| 33 | Collocations e expressões — *make a decision* | [33-collocations-e-expressoes.md](avancado/33-collocations-e-expressoes.md) |
 
 Legenda usada nos arquivos:
 - ✅ certo / ❌ errado

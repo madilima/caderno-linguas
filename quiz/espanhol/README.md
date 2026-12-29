@@ -21,19 +21,15 @@ Quiz de múltipla escolha para praticar o que está nas aulas de [espanhol/](../
 
 ## Como jogar
 
-1. Marque os temas e escolha o tamanho da rodada (10, 20 ou todas).
-2. Responda clicando na alternativa ou com as teclas **1** a **4**. **Enter** passa para a próxima.
-3. Depois de cada resposta aparece a explicação da regra.
-4. No fim, a tela mostra os erros com a resposta certa, e o botão **Refazer os erros** monta uma rodada só com eles.
+1. Abra o idioma no caderno e escolha a aba **Quiz**.
+2. Marque os temas e o tamanho da rodada (10, 20 ou todas).
+3. Responda clicando na alternativa ou com as teclas **1** a **4**. **Enter** passa para a próxima.
+4. No fim aparecem os erros com a resposta certa, e **Refazer os erros** monta uma rodada só com eles.
 
-As perguntas que você ainda não acertou entram primeiro nas rodadas. O progresso (perguntas dominadas e recorde) fica salvo no navegador.
+As perguntas que você ainda não acertou entram primeiro. Cada uma vale 5 XP na primeira vez que você acerta e 1 XP nas repetições. O progresso fica salvo no navegador.
 
 ## Arquivos
 
-| Arquivo | O que tem |
-|---|---|
-| `perguntas.js` | Os temas e o banco de perguntas. A primeira alternativa é sempre a certa; o jogo embaralha. |
-| `jogo.js` | A lógica das telas, da pontuação e do progresso salvo. |
-| `estilo.css` | O visual, com tema claro e escuro automáticos. |
+As perguntas estão em `perguntas.js`; a primeira alternativa é sempre a certa, e o jogo embaralha. A lógica e o visual são os mesmos para todos os idiomas e ficam em [site/quiz.js](../../site/quiz.js) e [site/estilo.css](../../site/estilo.css).
 
-Para acrescentar uma pergunta, copie uma linha de `perguntas.js`, dê um `id` novo e escreva a explicação. Não renumere os `id` antigos: o progresso salvo usa esses nomes.
+Para acrescentar uma pergunta, copie uma linha de `perguntas.js`, dê um `id` novo, escreva a explicação e atualize o `total` do quiz em [site/aulas.js](../../site/aulas.js). Não renumere os `id` antigos: o progresso salvo usa esses nomes.

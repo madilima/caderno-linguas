@@ -10,7 +10,7 @@
 
   As regras estão nas aulas de ingles/ (o número da aula aparece em TEMAS).
 */
-const TEMAS = {
+export const TEMAS = {
   tobe: { nome: 'Verbo to be', aula: '01' },
   artigos: { nome: 'Artigos', aula: '02' },
   plural: { nome: 'Plural e demonstrativos', aula: '03' },
@@ -32,10 +32,22 @@ const TEMAS = {
   documentacao: { nome: 'Documentação e erros', aula: '19' },
   commits: { nome: 'Commits, PRs e code review', aula: '20' },
   reunioes: { nome: 'Reuniões e entrevistas', aula: '21' },
+  relativas: { nome: 'Orações relativas', aula: '22' },
+  narrativa: { nome: 'Passado: was doing, had done', aula: '23' },
+  wish: { nome: 'Wish e condicionais mistas', aula: '24' },
+  indireto: { nome: 'Discurso indireto', aula: '25' },
+  gerundio: { nome: 'Gerúndio ou infinitivo', aula: '26' },
+  deducao: { nome: 'Modais de dedução', aula: '27' },
+  futuroperfeito: { nome: 'Futuro contínuo e perfeito', aula: '28' },
+  inversao: { nome: 'Inversão e ênfase', aula: '29' },
+  participios: { nome: 'Particípios e passiva avançada', aula: '30' },
+  conectivos: { nome: 'Conectivos e argumentação', aula: '31' },
+  registro: { nome: 'Registro e suavização', aula: '32' },
+  collocations: { nome: 'Collocations e expressões', aula: '33' },
   falsos: { nome: 'Falsos cognatos', aula: 'README' },
 };
 
-const PERGUNTAS = [
+export const PERGUNTAS = [
   // ----- Verbo to be -----
   { id: 'be-1', tema: 'tobe', frase: 'I ___ 25 years old.', opcoes: ['am', 'have', 'is', 'are'], explica: 'Idade em inglês é com to be: I am 25. "I have 25 years" é português traduzido.' },
   { id: 'be-2', tema: 'tobe', frase: 'The tests ___ green.', opcoes: ['are', 'is', 'am', 'be'], explica: '"The tests" é plural (they): are.' },
@@ -233,6 +245,126 @@ const PERGUNTAS = [
   { id: 're-5', tema: 'reunioes', frase: 'Sou formada em Ciência da Computação.', opcoes: ['I have a degree in Computer Science.', "I'm formed in Computer Science.", "I'm graduated of Computer Science.", 'I formed Computer Science.'], explica: '"Formed" é falso amigo aqui: have a degree in / graduated in.' },
   { id: 're-6', tema: 'reunioes', frase: 'Encerrando um e-mail:', opcoes: ['Let me know if you have any questions.', 'Any doubt, call me.', 'Waiting your answer.', 'I stay to your disposition.'], explica: 'As outras são português traduzido ao pé da letra.' },
   { id: 're-7', tema: 'reunioes', frase: 'Na entrevista técnica: "Deixa eu explicar minha solução."', opcoes: ['Let me walk you through my solution.', 'Let me explain you my solution.', 'Leave me explain my solution.', 'Let me to explain my solution.'], explica: 'Walk someone through = explicar passo a passo. Explain não aceita "explain you".' },
+
+  // ----- Orações relativas (B2) -----
+  { id: 'rel-1', tema: 'relativas', frase: 'The developer ___ fixed the bug is on vacation.', opcoes: ['who', 'which', 'whose', 'what'], explica: 'Pessoa como sujeito: who (ou that).' },
+  { id: 'rel-2', tema: 'relativas', frase: 'I work with a designer ___ portfolio is amazing.', opcoes: ['whose', 'who', "who's", 'that'], explica: 'Whose = cujo, cuja. Who\'s = who is.' },
+  { id: 'rel-3', tema: 'relativas', frase: 'My laptop, ___ is only a year old, has stopped working.', opcoes: ['which', 'that', 'what', 'who'], explica: 'Informação extra entre vírgulas não aceita that: use which.' },
+  { id: 'rel-4', tema: 'relativas', frase: 'Em qual frase o "that" pode sair?', opcoes: ['The book that I bought is good.', 'The book that won the prize is good.', 'The script that runs at night failed.', 'The person that called is my boss.'], explica: 'O pronome só pode sair quando é objeto, ou seja, quando vem um sujeito depois dele (I bought).' },
+  { id: 'rel-5', tema: 'relativas', frase: 'The tests passed on the first try, ___ surprised everyone.', opcoes: ['which', 'what', 'that', 'it'], explica: 'Para retomar a frase inteira ("o que"), use vírgula + which.' },
+  { id: 'rel-6', tema: 'relativas', frase: 'Qual está certa?', opcoes: ['The movie we watched was great.', 'The movie that we watched it was great.', 'The movie which we watched it was great.', 'The movie what we watched was great.'], explica: 'O pronome relativo já é o objeto: não repita com it.' },
+  { id: 'rel-7', tema: 'relativas', frase: 'Versão formal de "the project I\'m working on":', opcoes: ["the project on which I'm working", "the project on that I'm working", "the project on what I'm working", "the project which on I'm working"], explica: 'Depois de preposição vem which (coisas) ou whom (pessoas), nunca that.' },
+  { id: 'rel-8', tema: 'relativas', frase: '___ I need is more time.', opcoes: ['What', 'That', 'Which', 'The what'], explica: 'What = "aquilo que", sem nada antes.' },
+
+  // ----- Contando histórias no passado (B2) -----
+  { id: 'nar-1', tema: 'narrativa', frase: 'I ___ lunch when the server crashed.', opcoes: ['was having', 'had', 'have had', 'am having'], explica: 'Ação longa em andamento, interrompida por outra: past continuous.' },
+  { id: 'nar-2', tema: 'narrativa', frase: 'When I arrived, the meeting ___, so I missed the beginning.', opcoes: ['had already started', 'has already started', 'already starts', 'was already start'], explica: 'O "passado do passado": had + particípio.' },
+  { id: 'nar-3', tema: 'narrativa', frase: 'Eu morava em Recife (não moro mais).', opcoes: ['I used to live in Recife.', 'I use to live in Recife.', 'I would live in Recife.', 'I was used to live in Recife.'], explica: 'Estado passado que acabou: used to. Would só serve para hábitos (ações).' },
+  { id: 'nar-4', tema: 'narrativa', frase: "She's a nurse, so she's used ___ at night.", opcoes: ['to working', 'to work', 'working', 'work'], explica: 'Be used to (estar acostumado a) + -ing.' },
+  { id: 'nar-5', tema: 'narrativa', frase: 'Did you ___ play any sports as a child?', opcoes: ['use to', 'used to', 'using to', 'be used to'], explica: 'Com did, o d some: Did you use to...?' },
+  { id: 'nar-6', tema: 'narrativa', frase: 'They ___ for two hours when the bus finally came.', opcoes: ['had been waiting', 'have been waiting', 'are waiting', 'have waited'], explica: 'Duração até um ponto do passado: had been + -ing.' },
+  { id: 'nar-7', tema: 'narrativa', frase: '"When she arrived, we had left." O que aconteceu?', opcoes: ['Saímos antes de ela chegar.', 'Saímos assim que ela chegou.', 'Ela chegou e saiu conosco.', 'Ela saiu antes de nós.'], explica: 'Had left aconteceu antes de arrived. Com "we left", teríamos saído depois.' },
+  { id: 'nar-8', tema: 'narrativa', frase: 'Eu costumo correr às segundas.', opcoes: ['I usually run on Mondays.', 'I use to run on Mondays.', 'I used to run on Mondays.', "I'm used to run on Mondays."], explica: 'Hábito do presente: usually. Used to só fala do passado.' },
+
+  // ----- Wish e condicionais mistas (B2) -----
+  { id: 'wi-1', tema: 'wish', frase: 'I wish I ___ more free time these days.', opcoes: ['had', 'have', 'will have', 'would have'], explica: 'Lamentar o presente: wish + passado simples.' },
+  { id: 'wi-2', tema: 'wish', frase: 'I failed the exam. I wish I ___ harder.', opcoes: ['had studied', 'studied', 'have studied', 'would study'], explica: 'Lamentar o passado: wish + had + particípio.' },
+  { id: 'wi-3', tema: 'wish', frase: 'I ___ you get the job!', opcoes: ['hope', 'wish', 'want', 'would'], explica: 'É possível e você torce por isso: hope. Wish é para o irreal.' },
+  { id: 'wi-4', tema: 'wish', frase: 'If I had taken that job, I ___ in Berlin now.', opcoes: ['would be living', 'would have lived', 'will live', 'had lived'], explica: 'Condicional mista: causa no passado, consequência agora (would + verbo).' },
+  { id: 'wi-5', tema: 'wish', frase: "It's time we ___ this library. It's five years old.", opcoes: ['updated', 'update', 'will update', 'to update'], explica: "It's time + sujeito + passado." },
+  { id: 'wi-6', tema: 'wish', frase: "I'd rather you ___ anyone about this.", opcoes: ["didn't tell", "don't tell", 'not tell', "won't tell"], explica: "I'd rather + outra pessoa + passado." },
+  { id: 'wi-7', tema: 'wish', frase: 'Take an umbrella ___ it rains.', opcoes: ['in case', 'unless', 'as long as', 'otherwise'], explica: 'In case = para o caso de, por precaução.' },
+  { id: 'wi-8', tema: 'wish', frase: 'É melhor você fazer backup (aviso).', opcoes: ["You'd better back it up.", 'You better to back it up.', "You'd better to back it up.", "You're better back it up."], explica: "Had better + verbo sem to: You'd better back it up." },
+
+  // ----- Discurso indireto (B2) -----
+  { id: 'ind-1', tema: 'indireto', frase: '"I am busy." → She said she ___ busy.', opcoes: ['was', 'is being', 'has been', 'be'], explica: 'O tempo recua um passo: am → was.' },
+  { id: 'ind-2', tema: 'indireto', frase: 'He ___ me that the build was broken.', opcoes: ['told', 'said', 'spoke', 'explained'], explica: 'Tell exige a pessoa logo depois: told me. Say, não.' },
+  { id: 'ind-3', tema: 'indireto', frase: 'Could you tell me where ___?', opcoes: ['the documentation is', 'is the documentation', 'does the documentation is', 'the documentation does'], explica: 'Pergunta dentro de outra frase tem ordem de afirmação.' },
+  { id: 'ind-4', tema: 'indireto', frase: '"Do you use Docker?" → She asked me ___ Docker.', opcoes: ['if I used', 'did I use', 'that I used', 'if did I use'], explica: 'Pergunta de sim ou não: if / whether + ordem de afirmação.' },
+  { id: 'ind-5', tema: 'indireto', frase: `"Don't touch the database!" → She told us ___ the database.`, opcoes: ['not to touch', "don't touch", 'to not touching', "that don't touch"], explica: 'Ordem negativa: told + pessoa + not to + verbo.' },
+  { id: 'ind-6', tema: 'indireto', frase: 'He suggested ___ a cache.', opcoes: ['using', 'to use', 'me to use', 'use to'], explica: 'Suggest + -ing.' },
+  { id: 'ind-7', tema: 'indireto', frase: '"I will call you tomorrow." → Na semana passada, he said he ___.', opcoes: ['would call me the next day', 'will call me tomorrow', 'would call me tomorrow', 'called me the next day'], explica: 'Will → would; tomorrow → the next day, porque o dia já passou.' },
+  { id: 'ind-8', tema: 'indireto', frase: 'Me explica isso?', opcoes: ['Can you explain this to me?', 'Can you explain me this?', 'Can you explain to me about this it?', 'Can you explain for me this?'], explica: 'Explain something to someone, nunca "explain me".' },
+
+  // ----- Gerúndio ou infinitivo (B2) -----
+  { id: 'ger-1', tema: 'gerundio', frase: 'I look forward to ___ from you.', opcoes: ['hearing', 'hear', 'heard', 'be hearing'], explica: 'Aqui to é preposição, então vem -ing.' },
+  { id: 'ger-2', tema: 'gerundio', frase: 'We decided ___ the app in TypeScript.', opcoes: ['to rewrite', 'rewriting', 'rewrite', 'for rewrite'], explica: 'Decide + to + verbo.' },
+  { id: 'ger-3', tema: 'gerundio', frase: 'Try to avoid ___ global variables.', opcoes: ['using', 'to use', 'use', 'to using'], explica: 'Avoid + -ing.' },
+  { id: 'ger-4', tema: 'gerundio', frase: '"He stopped to smoke" significa:', opcoes: ['Parou o que fazia para fumar.', 'Parou de fumar.', 'Quase fumou.', 'Nunca fumou.'], explica: 'Stop to do = parar para fazer. Parar de fumar = stop smoking.' },
+  { id: 'ger-5', tema: 'gerundio', frase: 'My boss wants ___ on Saturday.', opcoes: ['me to work', 'that I work', 'I work', 'me working to'], explica: 'Want + pessoa + to + verbo.' },
+  { id: 'ger-6', tema: 'gerundio', frase: 'I opened the logs ___ the error.', opcoes: ['to find', 'for find', 'for to find', 'finding for'], explica: 'Finalidade ("para"): to + verbo.' },
+  { id: 'ger-7', tema: 'gerundio', frase: 'Thanks for ___ me.', opcoes: ['helping', 'help', 'to help', 'helped'], explica: 'Depois de preposição, sempre -ing.' },
+  { id: 'ger-8', tema: 'gerundio', frase: 'Remember ___ the door when you leave.', opcoes: ['to lock', 'locking', 'lock', 'locked'], explica: 'Lembrar de fazer: remember to do. Remember doing = lembrar do que já fez.' },
+
+  // ----- Modais de dedução (B2) -----
+  { id: 'ded-1', tema: 'deducao', frase: "She's not answering and her calendar is full. She ___ in a meeting.", opcoes: ['must be', "can't be", 'must to be', 'should have'], explica: 'Quase certeza que sim: must be.' },
+  { id: 'ded-2', tema: 'deducao', frase: "That ___ Leo. He's in Japan this week.", opcoes: ["can't be", "mustn't be", 'must be', "needn't be"], explica: "Quase certeza que não: can't be. Mustn't é proibição." },
+  { id: 'ded-3', tema: 'deducao', frase: 'Production is down again. We ___ more tests before the release.', opcoes: ['should have written', 'should wrote', 'must have written', 'should has written'], explica: 'Crítica ao que não foi feito: should have + particípio.' },
+  { id: 'ded-4', tema: 'deducao', frase: 'The street is wet. It ___ last night.', opcoes: ['must have rained', 'must rained', 'should have rained', 'must has rained'], explica: 'Dedução sobre o passado: must have + particípio.' },
+  { id: 'ded-5', tema: 'deducao', frase: "I'm not sure where my keys are. I ___ them at the office.", opcoes: ['might have left', 'might left', "can't have left", 'must to leave'], explica: 'Talvez, no passado: might have + particípio.' },
+  { id: 'ded-6', tema: 'deducao', frase: 'Relatando um bug: "O botão deveria salvar o formulário."', opcoes: ['The button is supposed to save the form.', 'The button is suppose save the form.', 'The button must have saved the form.', 'The button had better save the form.'], explica: 'Be supposed to = era para, deveria.' },
+  { id: 'ded-7', tema: 'deducao', frase: "I shouldn't have deleted that file. Isso quer dizer que:", opcoes: ['apaguei e me arrependi', 'não apaguei o arquivo', 'não posso apagar o arquivo', 'talvez eu tenha apagado'], explica: "Shouldn't have + particípio: foi feito, e não devia." },
+  { id: 'ded-8', tema: 'deducao', frase: 'Qual está escrita corretamente?', opcoes: ['You should have told me.', 'You should of told me.', 'You should have tell me.', 'You should had told me.'], explica: "Should've soa como \"should of\", mas a escrita certa é should have + particípio." },
+
+  // ----- Futuro contínuo e perfeito (B2) -----
+  { id: 'fp-1', tema: 'futuroperfeito', frase: "Don't call at 9. We ___ dinner.", opcoes: ["'ll be having", "'ll have had", 'have had', 'had'], explica: 'Ação em andamento em um momento futuro: will be + -ing.' },
+  { id: 'fp-2', tema: 'futuroperfeito', frase: 'By Friday, I ___ the report. You can read it over the weekend.', opcoes: ['will have finished', 'will be finishing', 'have finished', 'will have finish'], explica: 'Pronto antes de um prazo: will have + particípio.' },
+  { id: 'fp-3', tema: 'futuroperfeito', frase: 'Please send me the file ___ Friday. (prazo)', opcoes: ['by', 'until', 'since', 'for'], explica: 'By = prazo. Until = duração (até lá, continua).' },
+  { id: 'fp-4', tema: 'futuroperfeito', frase: "I'll be on vacation ___ Monday, so I can't reply before then.", opcoes: ['until', 'by', 'since', 'in'], explica: 'Situação que continua até um ponto: until.' },
+  { id: 'fp-5', tema: 'futuroperfeito', frase: "By the time you ___, I'll have left.", opcoes: ['arrive', 'will arrive', 'arrived', 'will have arrived'], explica: 'Depois de by the time e when, o verbo fica no presente.' },
+  { id: 'fp-6', tema: 'futuroperfeito', frase: 'A reunião está prestes a começar.', opcoes: ['The meeting is about to start.', 'The meeting is around to start.', 'The meeting is about starting to.', 'The meeting is near to starting.'], explica: 'Be about to + verbo = estar prestes a.' },
+  { id: 'fp-7', tema: 'futuroperfeito', frase: 'Eu ia te ligar, mas esqueci.', opcoes: ['I was going to call you, but I forgot.', 'I would going to call you, but I forgot.', 'I went to call you, but I forgot.', 'I will call you, but I forgot.'], explica: 'Plano que não aconteceu: was going to.' },
+  { id: 'fp-8', tema: 'futuroperfeito', frase: 'In May, she ___ here for ten years.', opcoes: ['will have been working', 'will be working', 'is working', 'has been working'], explica: 'Duração até um ponto do futuro: will have been + -ing.' },
+
+  // ----- Inversão e ênfase (C1) -----
+  { id: 'inv-1', tema: 'inversao', frase: 'Never ___ such clean code.', opcoes: ['have I seen', 'I have seen', 'I saw', 'have seen I'], explica: 'Never no começo pede inversão: auxiliar + sujeito.' },
+  { id: 'inv-2', tema: 'inversao', frase: 'Not only ___, but it also deleted the logs.', opcoes: ['did it fail', 'it failed', 'it did fail', 'did it failed'], explica: 'Not only + did + sujeito + verbo na forma base.' },
+  { id: 'inv-3', tema: 'inversao', frase: '___ any questions, please let me know.', opcoes: ['Should you have', 'You should have', 'If you should to have', 'Had you have'], explica: 'Condicional formal sem if: Should you have... = If you have...' },
+  { id: 'inv-4', tema: 'inversao', frase: '"Had I known, I would have called" é o mesmo que:', opcoes: ['If I had known, I would have called.', 'If I know, I will call.', 'I knew, so I called.', 'Because I knew, I called.'], explica: 'A inversão com had substitui if I had...' },
+  { id: 'inv-5', tema: 'inversao', frase: 'Only when I read the logs ___ the problem.', opcoes: ['did I understand', 'I understood', 'I did understand', 'understood I'], explica: 'Com only when, a inversão fica na oração principal.' },
+  { id: 'inv-6', tema: 'inversao', frase: 'Foi a Ana que corrigiu o bug.', opcoes: ['It was Ana who fixed the bug.', 'Was Ana who fixed the bug.', 'Ana it was that fixed the bug.', 'It was Ana which fixed the bug.'], explica: 'Cleft sentence: It was + pessoa + who/that. O it é obrigatório.' },
+  { id: 'inv-7', tema: 'inversao', frase: '—You never sent the file! —I ___ it. Check your spam folder.', opcoes: ['did send', 'do sent', 'did sent', 'was send'], explica: 'Do/does/did + verbo na forma base dá ênfase: mandei, sim.' },
+  { id: 'inv-8', tema: 'inversao', frase: 'No sooner had we deployed ___ the site went down.', opcoes: ['than', 'when', 'that', 'then'], explica: 'No sooner... than. Já hardly combina com when.' },
+
+  // ----- Particípios e passiva avançada (C1) -----
+  { id: 'par-1', tema: 'participios', frase: '___ in Rust, the tool is very fast.', opcoes: ['Written', 'Writing', 'Having written', 'Wrote'], explica: 'Sentido passivo (foi escrita): particípio.' },
+  { id: 'par-2', tema: 'participios', frase: '___ the tests, she opened the pull request.', opcoes: ['Having finished', 'Having finish', 'Finished', 'Have finished'], explica: 'Ação anterior do mesmo sujeito: having + particípio.' },
+  { id: 'par-3', tema: 'participios', frase: '"a file that contains the settings", mais curto:', opcoes: ['a file containing the settings', 'a file contained the settings', 'a file contains the settings', 'a file to containing the settings'], explica: 'Relativa ativa encurtada: -ing.' },
+  { id: 'par-4', tema: 'participios', frase: 'The data ___ in 2024 shows a clear trend.', opcoes: ['collected', 'collecting', 'was collected', 'that collected'], explica: 'Relativa passiva encurtada: the data (that was) collected.' },
+  { id: 'par-5', tema: 'participios', frase: 'The hackers are believed ___ the data last week.', opcoes: ['to have stolen', 'to steal', 'that stole', 'having stole'], explica: 'Fato anterior: are believed + to have + particípio.' },
+  { id: 'par-6', tema: 'participios', frase: 'Qual frase tem o particípio "solto" (errado)?', opcoes: ['Walking to work, the rain started.', 'Walking to work, I saw an accident.', 'Walking to work, she called her mom.', 'Walking to work, we got wet.'], explica: 'O sujeito escondido tem de ser o da oração principal, e a chuva não anda.' },
+  { id: 'par-7', tema: 'participios', frase: 'I hate ___ during meetings.', opcoes: ['being interrupted', 'be interrupted', 'being interrupting', 'been interrupted'], explica: 'Hate + -ing na passiva: being + particípio.' },
+  { id: 'par-8', tema: 'participios', frase: 'O arquivo parece ter sido apagado.', opcoes: ['The file seems to have been deleted.', 'The file seems to have deleted.', 'The file seems that was deleted.', 'The file seems having deleted.'], explica: 'Passiva anterior: to have been + particípio.' },
+
+  // ----- Conectivos e argumentação (C1) -----
+  { id: 'cn-1', tema: 'conectivos', frase: '___ the delay, we finished on time.', opcoes: ['Despite', 'Although', 'Despite of', 'However'], explica: 'Despite + substantivo, sem of. Although pede sujeito + verbo.' },
+  { id: 'cn-2', tema: 'conectivos', frase: '___ it was late, we kept working.', opcoes: ['Although', 'Despite', 'In spite of', 'Nevertheless'], explica: 'Although + sujeito + verbo.' },
+  { id: 'cn-3', tema: 'conectivos', frase: 'Qual está pontuada corretamente?', opcoes: ["It's risky; however, it might work.", "It's risky, however, it might work.", "It's risky however it might work.", "It's risky, however it might work."], explica: 'However liga duas frases com ponto ou ponto e vírgula antes, e vírgula depois.' },
+  { id: 'cn-4', tema: 'conectivos', frase: 'The flight was canceled ___ a storm.', opcoes: ['due to', 'because', 'since', 'although'], explica: 'Antes de substantivo: due to / because of. Because pede uma frase.' },
+  { id: 'cn-5', tema: 'conectivos', frase: 'Por outro lado, o suporte é limitado.', opcoes: ['On the other hand, support is limited.', 'In the other hand, support is limited.', 'By the other side, support is limited.', 'For other side, support is limited.'], explica: 'A expressão fixa é on the other hand.' },
+  { id: 'cn-6', tema: 'conectivos', frase: 'She prefers Python, ___ he prefers Java.', opcoes: ['whereas', 'despite', 'therefore', 'due to'], explica: 'Whereas contrasta dois fatos: "enquanto", "ao passo que".' },
+  { id: 'cn-7', tema: 'conectivos', frase: 'Write it down ___ you don\'t forget.', opcoes: ['so that', 'in order to', 'so as to', 'due to'], explica: 'Finalidade + sujeito e verbo: so that. In order to pede só o verbo.' },
+  { id: 'cn-8', tema: 'conectivos', frase: '"Admittedly, the migration takes time." Quem escreve está:', opcoes: ['reconhecendo um ponto contrário', 'dando um exemplo', 'concluindo o texto', 'negando o problema'], explica: 'Admittedly = é verdade que, admito que. Em geral vem um "that said" depois.' },
+
+  // ----- Registro e suavização (C1) -----
+  { id: 'reg-1', tema: 'registro', frase: 'Qual é o pedido mais educado?', opcoes: ['I was wondering if you could help me.', 'I want you to help me.', 'Help me, please.', 'Can you help me?'], explica: 'O passado cria distância e suaviza: I was wondering if you could...' },
+  { id: 'reg-2', tema: 'registro', frase: '—Would you mind closing the window? Você aceita dizendo:', opcoes: ['No, not at all.', 'Yes, I would.', 'Yes, I mind.', 'No, I will not.'], explica: 'A pergunta é "você se importaria?". Aceitar é dizer que não se importa.' },
+  { id: 'reg-3', tema: 'registro', frase: 'Would you mind ___ that?', opcoes: ['repeating', 'to repeat', 'repeat', 'repeated to'], explica: 'Mind + -ing.' },
+  { id: 'reg-4', tema: 'registro', frase: 'Qual conclusão é a mais cautelosa?', opcoes: ['The data suggests that users may prefer dark mode.', 'The data proves that users prefer dark mode.', 'All users prefer dark mode.', 'Users definitely prefer dark mode.'], explica: 'Suggest + may não afirmam mais do que os dados mostram.' },
+  { id: 'reg-5', tema: 'registro', frase: 'Versão formal de "ask for more information":', opcoes: ['request further information', 'get more info', 'want more stuff', 'find out more things'], explica: 'Ask for → request; more → further.' },
+  { id: 'reg-6', tema: 'registro', frase: 'Jeito educado de discordar em uma reunião:', opcoes: ["I'm not sure I agree. Could it be slow?", "You're wrong. It's slow.", 'I am not agree with you.', "That's a bad idea."], explica: 'Suavize e explique o motivo. E é "I don\'t agree", nunca "I am not agree".' },
+  { id: 'reg-7', tema: 'registro', frase: '___, the issue is still open. (até onde eu sei)', opcoes: ['As far as I know', 'Until where I know', 'As long as I know', 'So far I know'], explica: 'Expressão fixa: as far as I know (AFAIK).' },
+  { id: 'reg-8', tema: 'registro', frase: 'If a user forgets ___ password, they can reset it.', opcoes: ['their', 'its', 'your', 'theirs'], explica: 'They/their no singular, para uma pessoa sem gênero definido.' },
+
+  // ----- Collocations e expressões (C1) -----
+  { id: 'col-1', tema: 'collocations', frase: 'We need to ___ a decision today.', opcoes: ['make', 'do', 'have', 'put'], explica: 'Make a decision, e não "do".' },
+  { id: 'col-2', tema: 'collocations', frase: 'Posso fazer uma pergunta?', opcoes: ['Can I ask a question?', 'Can I make a question?', 'Can I do a question?', 'Can I put a question to ask?'], explica: 'Ask a question. "Make a question" é português traduzido.' },
+  { id: 'col-3', tema: 'collocations', frase: "Be careful: the ___ rain made the road dangerous.", opcoes: ['heavy', 'strong', 'hard', 'big'], explica: 'Chuva forte = heavy rain. Strong combina com coffee, wind, accent.' },
+  { id: 'col-4', tema: 'collocations', frase: 'We worked all weekend to ___ the deadline.', opcoes: ['meet', 'do', 'catch', 'reach to'], explica: 'Cumprir um prazo = meet a deadline. Perder = miss.' },
+  { id: 'col-5', tema: 'collocations', frase: '"Keep me in the loop" significa:', opcoes: ['me mantenha informado', 'me deixe em paz', 'repita o processo', 'me espere na entrada'], explica: 'In the loop = por dentro do que está acontecendo.' },
+  { id: 'col-6', tema: 'collocations', frase: 'The price depends ___ the size.', opcoes: ['on', 'of', 'from', 'in'], explica: 'Depend on. "Depend of" é português traduzido.' },
+  { id: 'col-7', tema: 'collocations', frase: '"We\'re back to square one" significa:', opcoes: ['voltamos à estaca zero', 'voltamos ao escritório', 'ficamos em primeiro lugar', 'fechamos o acordo'], explica: 'Back to square one = começar tudo de novo.' },
+  { id: 'col-8', tema: 'collocations', frase: 'Você tem razão.', opcoes: ["You're right.", 'You have reason.', 'You have right.', "You're with reason."], explica: 'Ter razão = be right.' },
 
   // ----- Falsos cognatos -----
   { id: 'fc-1', tema: 'falsos', frase: '"Actually" significa:', opcoes: ['na verdade', 'atualmente', 'realmente atual', 'atualizado'], explica: 'Atualmente = currently / nowadays.' },

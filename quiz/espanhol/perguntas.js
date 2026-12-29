@@ -10,7 +10,7 @@
 
   As regras estão nas aulas de espanhol/ (o número da aula aparece em TEMAS).
 */
-const TEMAS = {
+export const TEMAS = {
   articulos: { nome: 'Artigos', aula: '01 e 02' },
   demostrativos: { nome: 'Demonstrativos e possessivos', aula: '03 e 04' },
   presente: { nome: 'Presente', aula: '07' },
@@ -27,7 +27,7 @@ const TEMAS = {
   vocabulario: { nome: 'Falsos amigos e gênero', aula: 'README' },
 };
 
-const PERGUNTAS = [
+export const PERGUNTAS = [
   // ----- Artigos -----
   { id: 'art-1', tema: 'articulos', frase: 'Tengo ___ amiga en Sevilla.', opcoes: ['una', 'un', 'uno', 'la'], explica: '"Amiga" é feminino singular: una.' },
   { id: 'art-2', tema: 'articulos', frase: '___ agua está muy fría.', opcoes: ['El', 'La', 'Lo', 'Los'], explica: '"Agua" é feminina, mas começa com a tônico: el agua (e "el agua fría").' },
